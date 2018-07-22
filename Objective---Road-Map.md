@@ -14,7 +14,7 @@ AUTHENTICATION
 NON-REPUDIATION
 
 Full Security is Achieved Through:
-Physical
-Administrative and
-Technical Safeguards
+Physical,
+Administrative, and
+Technical Safeguards,
 COMMON SENSE
