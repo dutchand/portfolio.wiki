@@ -14,14 +14,15 @@ STRIDE - A threat categorization such as STRIDE is useful in the identification 
 
 
 Security Controls - Once the basic threat agents and business impacts are understood, the security manager should try to identify the set of controls that could prevent these threat agents. 
-Authentication
-Authorization
-Cookie Management
-Data/Input Validation
-Error Handling/Information leakage
-Logging/Auditing
-Cryptography
-Secure Code Environment
-Session Management
+
+Authentication,
+Authorization,
+Cookie Management,
+Data/Input Validation,
+Error Handling/Information leakage,
+Logging/Auditing,
+Cryptography,
+Secure Code Environment,
+Session Management.
 
 
